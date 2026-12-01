@@ -254,4 +254,3 @@ Keep real passwords, API keys, and signing secrets in your local `.env` file.
 ## 👨‍💻 Project Repository
 
 - [RAMU098/Class2Career-AI-Placement-Portal](https://github.com/RAMU098/Class2Career-AI-Placement-Portal)
-- [Upstream project by tharungutta](https://github.com/tharungutta/Class2Career-AI-Placement-Portal)
