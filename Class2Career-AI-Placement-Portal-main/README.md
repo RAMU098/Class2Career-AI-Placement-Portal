@@ -2,20 +2,20 @@
 
 <p align="center">
   <strong>From classroom learning to career-ready opportunities.</strong><br />
-  An AI-powered campus placement platform connecting students, recruiters, and placement officers.
+  A campus placement platform for students, recruiters, and placement officers.
 </p>
 
 <p align="center">
-  <a href="https://class2career-ai-placement-portal-production.up.railway.app"><strong>🌐 Live Website</strong></a>
+  <a href="https://github.com/RAMU098/Class2Career-AI-Placement-Portal"><strong>💻 GitHub Repository</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/tharungutta/Class2Career-AI-Placement-Portal"><strong>💻 GitHub Repository</strong></a>
+  <a href="https://class2career-ai-placement-portal-production.up.railway.app"><strong>🌐 Upstream Demo</strong></a>
 </p>
 
 <p align="center">
   <img alt="Java 17" src="https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white" />
-  <img alt="Spring Boot 3" src="https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?logo=springboot&logoColor=white" />
+  <img alt="Spring Boot 3.4" src="https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F?logo=springboot&logoColor=white" />
   <img alt="React 18" src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Ready-3178C6?logo=typescript&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
   <img alt="MySQL 8" src="https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white" />
 </p>
 
@@ -23,13 +23,9 @@
 
 ## 📌 Overview
 
-**Class to Career** is a full-stack campus placement and career-readiness portal designed to make the journey from academics to employment more structured, measurable, and accessible.
+**Class to Career** is a full-stack campus placement and career-readiness portal. Students can find internships and full-time openings, compare their verified skills with job requirements, improve their resumes, and track applications. Recruiters can manage openings and review candidates, while placement officers can coordinate drives and monitor placement activity.
 
-The platform brings **students, recruiters, and campus placement officers** into one connected workspace. Students can discover suitable opportunities, understand their skill gaps, verify their skills, improve their resumes, and prepare for upcoming hiring deadlines. Recruiters can manage job postings and candidates, while placement officers can coordinate drives and monitor campus-wide placement activity.
-
-Built with **Java 17, Spring Boot 3.4, Spring Security, MySQL 8, React 18, TypeScript, and Vite**, the platform also provides AI-powered preparation support through Gemini.
-
-> **Live application:** [Open Class to Career](https://class2career-ai-placement-portal-production.up.railway.app)
+The application uses **Java 17, Spring Boot, Spring Security, MySQL, React, and TypeScript**. With Google Gemini configured, students can generate preparation roadmaps based on missing skills and upcoming job deadlines.
 
 ---
 
@@ -39,47 +35,39 @@ Built with **Java 17, Spring Boot 3.4, Spring Security, MySQL 8, React 18, TypeS
 
 | Feature | What it does |
 | --- | --- |
-| **Skill-gap analysis** | Compares verified student skills with each published job's requirements and highlights matched and missing skills. |
-| **Academic eligibility** | Evaluates CGPA, branch, and graduation year separately from skill matching. |
-| **ATS resume checker** | Analyses PDF and Word resumes, provides an ATS compatibility score, section-wise feedback, and improvement suggestions. |
-| **Resume preview & application gate** | Lets students preview uploaded resumes and requires an ATS score above 80% before applying. |
-| **Skill verification tests** | Provides randomized 20-question MCQ assessments for catalog skills. A score of at least 75% is required to pass. |
-| **Proctored exam experience** | Includes full-screen exam mode, webcam monitoring, microphone-level monitoring, a 10-minute countdown, question navigation, and keyboard shortcuts. |
-| **Attempt history** | Keeps previous skill-test attempts available with learning-resource links. |
-| **AI preparation roadmap** | Uses Gemini to generate role-specific study plans based on missing skills and job deadlines, with progress tracking. |
-| **Missed opportunities archive** | Keeps expired opportunities accessible separately from active openings, so students can continue preparing. |
-| **Application tracker** | Offers List and Table views, application milestones, recruiter feedback, and upcoming drive information. |
-| **Notifications & reminders** | Notifies students about application updates and scheduled drives, with alerts for deadlines or drives approaching within 24 hours. |
-| **Drive calendar** | Shows placement drives and supports Google Calendar export and downloadable `.ics` invites. |
+| **Skill-gap analysis** | Compares verified student skills with job requirements and identifies matched and missing skills. |
+| **Academic eligibility** | Checks requirements such as CGPA, branch, and graduation year. |
+| **ATS resume checker** | Analyses resumes and provides an ATS score, section-level feedback, and suggestions. |
+| **Resume preview and application eligibility** | Lets students preview an uploaded resume. The ATS score must be above 80% to meet the resume requirement for applying. |
+| **Skill verification tests** | Uses 20-question assessments with a passing score of 75%. |
+| **Proctored assessment interface** | Provides a timed quiz with full-screen mode, webcam and microphone checks, and question navigation. |
+| **Attempt history** | Shows previous assessment results and links to learning resources. |
+| **AI preparation roadmap** | Generates a study plan based on missing skills and the application deadline when Gemini is configured. |
+| **Application tracker** | Shows application milestones, recruiter feedback, and upcoming drives. |
+| **Placement notifications and calendar** | Displays application updates and drive dates, with calendar export options. |
 
 ### 🧑‍💼 2. Recruiter Portal
 
 - Create and manage internship and full-time job postings.
 - Review candidate profiles, resumes, skill matches, and academic eligibility.
-- Filter candidates by application status.
-- Update candidate statuses in bulk: **Shortlisted, Selected, or Rejected**.
-- Add feedback notes for candidates.
-- Export candidate/application data to CSV.
+- Filter applicants by application status.
+- Shortlist, select, or reject candidates and add feedback.
+- Export applicant data to CSV.
 - Schedule technical assessments and interview drives.
 
 ### 🏫 3. Placement Officer Portal
 
 - Coordinate and schedule campus placement drives.
-- Make drive schedules visible to eligible students.
-- Monitor campus-wide placement funnel metrics and hiring trends.
-- Review charts highlighting commonly missing skills.
+- Monitor placement activity and application outcomes.
+- Review commonly missing student skills.
 - Access the verified company directory.
 
 ### 🔐 4. Security, Performance & Accessibility
 
-- Email/password authentication and Google Sign-In.
-- Spring Security with HttpOnly JWT cookies and CSRF protection.
-- Sliding inactivity-based session timeout.
+- Email and password authentication, with optional Google Sign-In.
+- Spring Security, HttpOnly JWT cookies, and CSRF protection.
 - Route-based frontend code splitting and compressed assets.
-- Immutable asset caching and a custom 404 page.
-- Lightweight loading animation for longer page loads.
-- Keyboard-accessible skip link, semantic page landmarks, accessible labels, and reduced-motion support.
-- Keyboard shortcuts and clear question states in skill assessments.
+- Keyboard navigation, accessible form labels, and reduced-motion support.
 
 ---
 
@@ -88,52 +76,29 @@ Built with **Java 17, Spring Boot 3.4, Spring Security, MySQL 8, React 18, TypeS
 | Layer | Technologies |
 | --- | --- |
 | **Frontend** | React 18, TypeScript, Vite |
-| **Styling & UI** | Tailwind CSS, Motion, Lucide Icons |
-| **Charts & Visualisation** | Recharts |
-| **Backend** | Java 17, Spring Boot 3.4 |
-| **Security** | Spring Security, HttpOnly JWT cookies, CSRF |
+| **Styling and UI** | Tailwind CSS, Motion, Lucide |
+| **Charts** | Recharts |
+| **Backend** | Java 17, Spring Boot 3.4, Maven |
+| **Security** | Spring Security, JWT, CSRF |
 | **Persistence** | Spring Data JPA, Hibernate |
 | **Database** | MySQL 8.0 |
-| **Database Migrations** | Flyway |
-| **Document Processing** | Apache PDFBox |
-| **AI Integration** | Google Gemini |
-| **Deployment & Containers** | Docker, Docker Compose, Railway |
+| **Database migrations** | Flyway |
+| **Resume processing** | Apache PDFBox |
+| **AI integration** | Google Gemini |
+| **Packaging and deployment** | Docker, Docker Compose, Railway configuration |
 
 ---
 
 ## 🏗️ Application Architecture
 
-The application follows a frontend–backend architecture:
-
-1. **React frontend** — provides role-based workspaces and communicates with the backend through application APIs.
-2. **Spring Boot backend** — handles authentication, business logic, placement workflows, resume processing, skill assessments, and data access.
-3. **MySQL database** — stores application data, with Flyway managing database schema migrations.
-4. **External integrations** — support AI-generated preparation plans, Google authentication/calendar workflows, and deployment.
-
-```text
-┌──────────────────────────────────────────────────────┐
-│                    React Frontend                    │
-│             React • TypeScript • Vite                │
-│        Student • Recruiter • Placement Officer       │
-└─────────────────────────┬────────────────────────────┘
-                          │ API requests
-                          ▼
-┌──────────────────────────────────────────────────────┐
-│                  Spring Boot Backend                 │
-│       REST APIs • Spring Security • Business Logic   │
-│       Resume Analysis • Skill Tests • Job Matching   │
-└─────────────────────────┬────────────────────────────┘
-                          │ JPA / Hibernate
-                          ▼
-┌──────────────────────────────────────────────────────┐
-│                     MySQL 8.0                        │
-│                Persistent Application Data           │
-│                   Flyway Migrations                  │
-└──────────────────────────────────────────────────────┘
-
-       External integrations: Gemini • Google Sign-In
-                 Google Calendar • Railway
+```mermaid
+flowchart LR
+    UI["React frontend"] -->|REST API| API["Spring Boot backend"]
+    API -->|JPA and Hibernate| DB["MySQL database"]
+    API -->|Preparation roadmaps| AI["Google Gemini"]
 ```
+
+The React frontend provides separate workspaces for students, recruiters, and placement officers. Spring Boot applies the placement rules and handles authentication, resume analysis, skills, applications, and database access. Flyway manages MySQL schema changes.
 
 ---
 
@@ -141,138 +106,118 @@ The application follows a frontend–backend architecture:
 
 ```text
 Class2Career-AI-Placement-Portal/
-│
-├── backend/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/              # Spring Boot application source
-│   │   │   └── resources/         # Configuration and Flyway migrations
-│   │   └── test/                  # Backend tests
-│   └── mvnw / mvnw.cmd            # Maven Wrapper
-│
-├── frontend/
-│   ├── src/                       # React and TypeScript application
-│   ├── public/                    # Static frontend assets
-│   └── package.json               # Frontend scripts and dependencies
-│
-├── scripts/                       # Build and startup helper scripts
-├── Dockerfile                     # Multi-stage application image
-├── docker-compose.yml             # Local multi-container setup
-├── railway.toml                   # Railway deployment configuration
-├── .env.example                   # Environment variable template
-└── README.md
+└── Class2Career-AI-Placement-Portal-main/
+    ├── backend/
+    │   ├── pom.xml
+    │   ├── mvnw
+    │   ├── mvnw.cmd
+    │   └── src/
+    │       ├── main/
+    │       │   ├── java/
+    │       │   └── resources/
+    │       └── test/
+    ├── frontend/
+    │   ├── src/
+    │   ├── public/
+    │   └── package.json
+    ├── scripts/
+    ├── .env.example
+    ├── Dockerfile
+    ├── docker-compose.yml
+    ├── railway.toml
+    └── README.md
 ```
 
-*This is a high-level guide to the repository. Individual source folders may contain additional modules and configuration files.*
+Run the application commands from `Class2Career-AI-Placement-Portal-main/`, the folder that contains `docker-compose.yml`.
 
 ---
 
 ## 🚀 Getting Started
 
-You can run the project locally using Docker (recommended) or start the backend and frontend separately.
-
 ### Prerequisites
 
-| Tool | Version |
+| Tool | When you need it |
 | --- | --- |
-| Java | 17 or later |
-| Node.js | 20 or later |
-| MySQL | 8.0 |
-| Docker Desktop | Required for the Docker option |
-| Git | Latest recommended |
+| **Git** | To clone the repository |
+| **Docker Desktop** | To run the application and MySQL together |
+| **JDK 17** | To run the backend locally |
+| **Node.js 20** | To run the frontend locally |
+| **MySQL 8.0** | To run the backend with a local database |
+| **IntelliJ IDEA** | Optional IDE for running the Java backend |
 
-### Option 1 — Run with Docker (Recommended)
+### Clone the repository
 
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/tharungutta/Class2Career-AI-Placement-Portal.git
-cd Class2Career-AI-Placement-Portal
+```powershell
+git clone https://github.com/RAMU098/Class2Career-AI-Placement-Portal.git
+Set-Location .\Class2Career-AI-Placement-Portal\Class2Career-AI-Placement-Portal-main
 ```
 
-**2. Create your environment file**
+If you downloaded a ZIP, extract it and open PowerShell in the folder containing `docker-compose.yml`.
 
-macOS / Linux:
+### Option 1 — Run with Docker
 
-```bash
-cp .env.example .env
-```
-
-Windows PowerShell:
+**1. Create the local environment file.** If `.env` already exists, open it and keep your existing settings.
 
 ```powershell
 Copy-Item .env.example .env
+notepad .env
 ```
 
-Open `.env` and provide your own local configuration values. Refer to `.env.example` for the required variable names. Configure values such as database credentials, a secure JWT signing secret, and optional Gemini and Google OAuth credentials.
+Set `DB_PASSWORD`, `MYSQL_ROOT_PASSWORD`, and `JWT_SECRET`. If local MySQL already uses port `3306`, add `MYSQL_PORT=3307` to `.env`.
 
-**3. Build and start the application**
+**2. Start Docker Desktop, then build and start the containers.**
 
-```bash
+```powershell
 docker compose up --build -d
+docker compose ps
 ```
 
-**4. Open the application**
+**3. Open the application.** Visit the [local site](http://localhost:8080) and use the [health endpoint](http://localhost:8080/api/health) to check the backend.
 
-Visit [http://localhost:8080](http://localhost:8080) in your browser.
+To follow logs or stop the containers, run the commands separately.
 
-To stop the containers:
+```powershell
+docker compose logs -f app
+```
 
-```bash
+```powershell
 docker compose down
 ```
 
-### Option 2 — Run Backend and Frontend Separately
+### Option 2 — Run the Backend and Frontend Separately
 
-**1. Clone the repository**
+**1. Configure MySQL.** In MySQL Workbench, create the `placement_path` schema and give your database user access to it. Set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD` in the application folder’s `.env` file. Flyway manages table creation.
 
-```bash
-git clone https://github.com/tharungutta/Class2Career-AI-Placement-Portal.git
-cd Class2Career-AI-Placement-Portal
-```
-
-**2. Configure the environment**
-
-Create your local `.env` file from `.env.example` and configure the required values. Make sure a local MySQL 8.0 server is running and the database connection settings match your configuration.
-
-**3. Start the Spring Boot backend**
-
-Open a terminal:
-
-```bash
-cd backend
-./mvnw spring-boot:run
-```
-
-On Windows PowerShell:
+**2. Start the Spring Boot backend.** In IntelliJ, open `backend/pom.xml`, select **JDK 17**, and run `com.placementportal.PlacementPortalApplication`. Use `backend` as the run configuration’s working directory. To start from PowerShell, run these commands from the application folder.
 
 ```powershell
+Set-Location backend
 .\mvnw.cmd spring-boot:run
 ```
 
-**4. Start the React frontend**
+**3. Start the React frontend.** Open a second PowerShell terminal in the application folder.
 
-Open a second terminal from the repository root:
-
-```bash
-cd frontend
-npm install
+```powershell
+Set-Location frontend
+npm ci
 npm run dev
 ```
 
-**5. Open the local frontend**
-
-Use the development URL printed by Vite in your terminal.
+**4. Open the frontend.** Visit [http://localhost:5173](http://localhost:5173). Vite forwards `/api` requests to the backend on port `8080`.
 
 ---
 
 ## ⚙️ Configuration & Security Notes
 
-- Start with `.env.example`; create your own `.env` locally.
-- Never commit real passwords, JWT signing secrets, API keys, OAuth secrets, or production environment files.
-- Use your own credentials for optional Gemini and Google integrations.
-- Keep local database configuration consistent with the backend configuration.
-- Do not reuse production secrets in a local development environment.
+| Setting | Purpose |
+| --- | --- |
+| `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` | Connect Spring Boot to MySQL. Docker Compose supplies its own database URL. |
+| `JWT_SECRET` | Signs session tokens. Set a long random value. |
+| `SPRING_PROFILES_ACTIVE` | Use `demo` to seed sample accounts for local testing. |
+| `GEMINI_API_KEY`, `GEMINI_MODEL` | Enable and configure Gemini preparation roadmaps. |
+| `GOOGLE_CLIENT_ID` | Enables Google Sign-In with a Google OAuth web client ID. |
+
+Keep real passwords, API keys, and signing secrets in your local `.env` file.
 
 ---
 
@@ -280,48 +225,32 @@ Use the development URL printed by Vite in your terminal.
 
 **For students**
 
-1. Create an account and sign in.
-2. Complete the profile and academic details.
-3. Explore published placement opportunities.
-4. Review skill matches, missing skills, and eligibility.
-5. Upload a resume and review the ATS feedback.
-6. Complete skill verification assessments.
-7. Follow the AI-generated preparation roadmap.
-8. Apply for suitable roles and track application updates and drives.
+1. Sign in and complete your profile and academic details.
+2. Browse published opportunities and review your eligibility and skill gaps.
+3. Upload a resume, review the ATS feedback, and take skill assessments.
+4. Apply for suitable roles and track application updates and placement drives.
 
 **For recruiters**
 
-1. Sign in to the recruiter workspace.
-2. Publish internship or full-time opportunities.
-3. Review eligible applicants and their profiles.
-4. Update application decisions and provide feedback.
-5. Schedule drives and export candidate information.
+1. Publish an internship or full-time opening.
+2. Review applicants, resumes, skill matches, and eligibility.
+3. Update application statuses, share feedback, and schedule interviews.
 
 **For placement officers**
 
-1. Access the placement management workspace.
-2. Schedule campus drives.
-3. Monitor placement activity and hiring analytics.
-4. Review skill-gap trends across students.
+1. Coordinate and publish campus placement drives.
+2. Monitor the placement funnel and review skill-gap trends.
 
 ---
 
 ## 🌱 Future Scope
 
-The platform is designed to support further enhancements such as richer analytics, expanded skill-question libraries, additional learning integrations, and more placement workflow automation.
+- Expand the skill assessment question bank.
+- Add more learning resources for missing skills.
+- Provide department-level placement reports and semester comparisons.
 
 ---
 
 ## 👨‍💻 Project Repository
 
-**Class to Career — AI Smart Placement & Skill-Gap Portal**
-
-- **GitHub:** [tharungutta/Class2Career-AI-Placement-Portal](https://github.com/tharungutta/Class2Career-AI-Placement-Portal)
-- **Live Website:** [Open Class to Career](https://class2career-ai-placement-portal-production.up.railway.app)
-
----
-
-<p align="center">
-  <strong>Class to Career</strong><br />
-  <em>Discover your gaps. Build your skills. Get career-ready.</em>
-</p>
+- [RAMU098/Class2Career-AI-Placement-Portal](https://github.com/RAMU098/Class2Career-AI-Placement-Portal)
